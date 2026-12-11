@@ -3,7 +3,7 @@
 ## Use the Amazon Web Services (AWS) provider to interact with the many resources supported by AWS.
 ##---------------------------------------------------------------------------------------------------------------------------
 provider "aws" {
-  region = "us-east-1"
+  region = "ca-central-1"
 }
 
 ##----------------------------------------------------------------------------------
@@ -31,7 +31,7 @@ module "subnets" {
   name               = "subnets"
   environment        = "test"
   label_order        = ["name", "environment"]
-  availability_zones = ["us-east-1a", "us-east-1b"]
+  availability_zones = ["ca-central-1a", "ca-central-1b"]
   vpc_id             = module.vpc.vpc_id
   type               = "public"
   igw_id             = module.vpc.igw_id
